@@ -6,10 +6,10 @@ The angular and position sensors are [HEDM550 quadrature encoders](http://hades.
 
 Multiplying the current encoder tick value by these scaling coefficients will calculate the distance/angle in meters/radians.
 
-| Axis    | Scaling Factor |
-| ------- | -------------- |
-| X Axis  | 5.8157e-5      |
-| Y Axis  | 5.8157e-5      |
-| Z Axis  | 2.2150e-5      |
-| X Angle | 1.5340e-3      |
-| Y Angle | 1.5340e-3      |
+| Axis    | Scaling Factor | Final Unit |
+| ------- | -------------- | ---------- |
+| X Axis  | 5.8157e-5      | Meters     |
+| Y Axis  | 5.8157e-5      | Meters     |
+| Z Axis  | 2.2150e-5      | Meters     |
+| X Angle | 1.5340e-3      | Radians    |
+| Y Angle | 1.5340e-3      | Radians    |
