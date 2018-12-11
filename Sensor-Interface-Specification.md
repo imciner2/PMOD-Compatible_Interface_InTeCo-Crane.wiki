@@ -4,7 +4,7 @@ The angular and position sensors are [HEDM550 quadrature encoders](http://hades.
 
 ## Computing Positions:
 
-Multiplying the current encoder tick value by these scaling coefficients will produce calculate the distance/angle in meters/radians.
+Multiplying the current encoder tick value by these scaling coefficients will calculate the distance/angle in meters/radians.
 
 | Axis    | Scaling Factor |
 | ------- | -------------- |
