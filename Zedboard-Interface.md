@@ -1,5 +1,8 @@
 # Interfacing with a Zedboard
 
+This page describes the connections for interfacing the crane with a Zedboard.
+All the signals are routed to the PL fabric through the EPP MIO pins, so they can be directly connected to IP Cores.
+
 ## Physical Layout
 
 The recommended way of connecting the interface board to the Zedboard is the following connection:
