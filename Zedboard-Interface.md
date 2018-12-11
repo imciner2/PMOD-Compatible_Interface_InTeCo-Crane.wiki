@@ -20,7 +20,7 @@ This can be physically arranged as follows:
 
 Using the connection scheme shown above, the pin mapping into the Zedboard is as follows:
 
-**Angular Encoders:**
+### Angular Encoders:
 
 | Function               | Zedboard PMOD Pin | Zynq EPP Pin |
 | ---------------------- | ----------------- | ------------ |
@@ -29,7 +29,7 @@ Using the connection scheme shown above, the pin mapping into the Zedboard is as
 | Angle Y Encoder A wave | JA3               | Y19          |
 | Angle Y Encoder B Wave | JA4               | AA9          |
 
-**Z Axis Motor & Encoder:**
+### Z Axis Motor & Encoder:
 
 | Function                      | Zedboard PMOD Pin | Zynq EPP Pin |
 | ----------------------------- | ----------------- | ------------ |
@@ -41,7 +41,7 @@ Using the connection scheme shown above, the pin mapping into the Zedboard is as
 | Z Axis Encoder A Wave         | JB8               | W10          |
 | Z Axis Limit Switch           | JB9               | V9           |
 
-**Y Axis Motor & Encoder:**
+### Y Axis Motor & Encoder:
 
 | Function                      | Zedboard PMOD Pin | Zynq EPP Pin |
 | ----------------------------- | ----------------- | ------------ |
@@ -53,7 +53,7 @@ Using the connection scheme shown above, the pin mapping into the Zedboard is as
 | Y Axis Encoder A Wave         | JC3_N             | T6           |
 | Y Axis Limit Switch           | JC4_P             | T4           |
 
-**X Axis Motor & Encoder:**
+### X Axis Motor & Encoder:
 
 | Function                      | Zedboard PMOD Pin | Zynq EPP Pin |
 | ----------------------------- | ----------------- | ------------ |
