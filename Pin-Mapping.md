@@ -8,6 +8,8 @@ PMODS J2, J3 and J4 have the signals for the Z, Y and X axis motors and encoders
 PMOD J1 contains the signals for the two angular encoders.
 PMOD J4 also contains the power connection for the board, so it must always be connected for proper operation.
 
+<img src="https://raw.githubusercontent.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/master/5-Documentation/Pictures/BoardTop.png" width="1000">
+
 ## PMOD Pin Assignments
 
 **J1: Angular Encoder Signals**
