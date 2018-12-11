@@ -3,9 +3,6 @@
 ## Physical Layout
 
 The recommended way of connecting the interface board to the Zedboard is the following connection:
-<img src="https://raw.githubusercontent.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/master/5-Documentation/Pictures/ZedboardAttachment.jpg" width="1000">
-
-This has the following connections:
 
 | Interface Board | Zedboard |
 | --------------- | -------- |
@@ -14,7 +11,10 @@ This has the following connections:
 | J3              | JC       |
 | J4              | JD       |
 
-For the Zedboard, the power jumper P2 should be selecting the +3.3v power rail.
+This can be physically arranged as follows:
+<img src="https://raw.githubusercontent.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/master/5-Documentation/Pictures/ZedboardAttachment.jpg" width="1000">
+
+**Note: For the Zedboard, the power jumper P2 should be selecting the +3.3v power rail.**
 
 ## Pin Mapping
 
