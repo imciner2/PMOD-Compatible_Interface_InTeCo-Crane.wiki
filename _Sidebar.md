@@ -1,4 +1,5 @@
 * [Overview](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki)
+* [Jumpers](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Jumpers)
 * **Specifications:**
   * [Motor Interface](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Motor-Interface-Specifications)
   * [Sensor Interface](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Sensor-Interface-Specification)
