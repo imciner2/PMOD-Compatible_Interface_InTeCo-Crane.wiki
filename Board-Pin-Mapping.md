@@ -1,4 +1,4 @@
-# Pin Mapping
+# Board Pin Mapping
 
 ## Connectors
 
