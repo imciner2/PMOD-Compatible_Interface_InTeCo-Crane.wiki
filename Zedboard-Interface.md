@@ -21,7 +21,7 @@ This can be physically arranged as follows:
 
 ## Pin Mapping
 
-Using the connection scheme shown above, the pin mapping into the Zedboard is as follows:
+Using the connection scheme shown above, the pin mapping into the Zedboard is contained in the following tables. The xdc constraint file that can be included in Vivado to map these pins can be found [here](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/blob/master/3-Software/zedboardCranePorts.xdc).
 
 ### Angular Encoders:
 
