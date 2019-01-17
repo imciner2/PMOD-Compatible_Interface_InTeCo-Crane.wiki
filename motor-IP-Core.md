@@ -4,6 +4,16 @@
 
 The _motor_ IP core contains only wire interfaces for supplying the settings to the core, allowing for logic on the PL fabric to directly interface with the motors.
 
+## Table of Contents
+  * [Parameters](#parameters)
+  * [Input Ports](#input-ports)
+    + [Control Ports](#control-ports)
+    + [Motor Feedback](#motor-feedback)
+    + [Motor Commands](#motor-commands)
+  * [Output Ports](#output-ports)
+    + [Motor Commands](#motor-commands-1)
+    + [Status Flags](#status-flags)
+
 ## Parameters
 
 The IP core has several parameters that affect its operation.
@@ -57,11 +67,15 @@ This parameter defines the number of bits used in the counter creating the PWM w
 
 ## Output Ports
 
+### Motor Commands
+
 **MOTOR_PWM** - PWM signal to send to the motor
 
 **MOTOR_DIREC** - Direction flag to send to the motor
 
 **MOTOR_BRAKE** - Brake flag to send to the motor
+
+### Status Flags
 
 **LIMIT_FLAGS** - When 1, the limit switch is activated and preventing motor movement. Bit 0 corresponds to the hardware limit switch, while the remaining bits correspond to the soft limit switches. The size of this port is _Num Motor Limit Flags_+1.
 
