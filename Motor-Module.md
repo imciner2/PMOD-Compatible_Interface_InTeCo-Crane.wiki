@@ -1,6 +1,6 @@
 # Overview
 
-The motor module IP cores provided in the 3-Software/VivadoIP directory are designed to interface with the power amplifier attached to the crane. They will generate the PWM signal to send to the motor, and read in the limit switch status. They also contain safety features to stop the movement of the crane when either a limit switch is triggered or a thermal overload is detected.
+The motor module IP cores provided in the 3-Software/VivadoIP directory are designed to interface a project in Vivado with the power amplifier attached to the crane. They will generate the PWM signal to send to the motor, and read in the limit switch status. They also contain safety features to stop the movement of the crane when either a limit switch is triggered or a thermal overload is detected.
 
 # _motor_ IP Core 
 
