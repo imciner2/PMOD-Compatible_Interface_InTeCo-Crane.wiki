@@ -7,5 +7,6 @@
   * [Breakout Board](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Board-Pin-Mapping)
   * [Zedboard Connection](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Zedboard-Interface)
 * **HDL Components:**
-  * [Motor Module](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Motor-Module)
-  * [AXI Motor Module](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/AXI-Motor-Module)
+  * [Motor Modules](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/Motor-Module)
+    * [_motor_ IP Core](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/motor-IP-Core)
+    * [_axi_motor_ IP Core](https://github.com/imciner2/PMOD-Compatible_Interface_InTeCo-Crane/wiki/axi_motor-IP-Core)
